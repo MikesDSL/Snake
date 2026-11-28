@@ -1,4 +1,5 @@
 <img width="320" height="183" alt="I tried" src="https://github.com/user-attachments/assets/ce4be35e-18e4-4d1b-94ca-eead21ebb735" />
+
 # Snake Game
 - Basic snake game with some pixel art assets and a cursed turtle snake
 - I tried...💔
